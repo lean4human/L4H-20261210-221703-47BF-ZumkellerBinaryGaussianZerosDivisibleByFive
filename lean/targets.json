@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-221703-47BF-ZumkellerBinaryGaussianZerosDivisibleByFive",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Show that every nonnegative integer whose binary digit polynomial vanishes at the Gaussian imaginary unit is divisible by five. In terms of the evaluation $z$ defined below, this is\n\n$$\\forall m\\in\\mathbb{N},\\qquad z(m)=0\\implies 5\\mid m.$$",
+          "title": "Zumkeller’s divisibility conjecture for zeros of the binary Gaussian evaluation",
+          "value": "The conjecture connects a binary digit polynomial evaluated at the Gaussian imaginary unit with divisibility of the represented integer by five. It ranges over all nonnegative integers."
+        },
+        "zh": {
+          "statement": "证明任意一个在高斯虚数单位处二进制数位多项式取值为零的非负整数都能被五整除。用下文定义的取值函数 $z$ 表示，命题写作\n\n$$\\forall m\\in\\mathbb{N},\\qquad z(m)=0\\implies 5\\mid m.$$",
+          "title": "Zumkeller 关于二进制高斯取值为零时的整除猜想",
+          "value": "该猜想将二进制数位多项式在高斯虚数单位处的取值与所表示整数的被五整除性联系起来，涵盖所有非负整数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Reinhard Zumkeller"
+        ],
+        "locator": "OEIS A131853, Name and Comments, with the definition in OEIS A131851, Name and Formula.",
+        "path": "README.md",
+        "prior_credit": "Reinhard Zumkeller posed the divisibility conjecture in OEIS A131853. The Trureturing Blueprint records a Lean proof of the full conjecture.",
+        "revision": "93b873aa0bd99fab80faa37e9bd0ff68ca36da96",
+        "sha256": "9f3067960b84e17fc2f320264677fd11cd9edf82e24b3e1a55ba4569282fdf5b"
+      },
+      "state": "preparing",
+      "target_digest": "a9dea51a26de95157af249616b53832a4cc83ddb0b1caa3080febebba0d19378"
+    }
+  }
 }
