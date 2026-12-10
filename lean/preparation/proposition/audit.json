@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zero argument has all digits zero and evaluates to Gaussian zero. Leading zero digits leave a value unchanged.",
+      "clause": "binary-gaussian-evaluation",
+      "conclusion": "The frozen local function assigns the Gaussian value of the same digit polynomial specified by the source definition.",
+      "definitions": "The digit at index k is weighted by the kth power of the imaginary unit, with the Gaussian integer pair of zero and one representing that unit.",
+      "dependencies": "The A131851 Name is quoted in the A131853 link title. Lean uses the Mathlib Gaussian integer type and natural binary recursion.",
+      "hypotheses": "The digits belong to zero and one and have finite support because they come from a natural argument. The natural input is arbitrary.",
+      "nonvacuity": "The definition applies to every natural argument. For instance the input one has only the constant digit and evaluates to Gaussian one.",
+      "quantifiers": "For every natural argument, its unique finite-support binary expansion determines the digits used in the evaluation.",
+      "scope_and_credit": "OEIS A131851 provides the definition linked by Zumkeller’s A131853 entry. The later Blueprint uses the same evaluation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When both the higher-bit quotient and the low bit are zero, the written step agrees with the zero base value in the source program.",
+      "clause": "zero-and-bit-recursion",
+      "conclusion": "The initial value and the recursive step coincide with the A131853 Mathematica code and the recurrence quoted from A131851.",
+      "definitions": "For a binary step, the low bit contributes a constant and multiplication by the Gaussian imaginary unit shifts the remaining digit weights by one.",
+      "dependencies": "The quotient and remainder by two in the source program correspond to the remaining argument and the Boolean bit supplied by natural binary recursion.",
+      "hypotheses": "The higher-bit quotient is natural and the low bit is either zero or one. These domains are encoded by the arguments of the recursion.",
+      "nonvacuity": "The binary cases describe actual expansions. A higher-bit quotient of zero and a low bit of one describe the natural number one.",
+      "quantifiers": "The recursion is specified for each natural higher-bit quotient and either possible low bit, including the zero and zero pair.",
+      "scope_and_credit": "This clause formalizes the defining recursion for the sequence in Zumkeller’s original conjecture. The fixed Blueprint restates it in Definition 1.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first sequence value is zero, which is a natural argument divisible by five. The sequence index instead starts at one.",
+      "clause": "zero-implies-divisibility",
+      "conclusion": "The conjecture that every sequence value has remainder zero modulo five is the natural-number divisibility conclusion in the frozen Lean implication.",
+      "definitions": "The premise is equality with zero in the Gaussian integers, equivalent to the simultaneous vanishing of the two integer coordinates described in the source Comments.",
+      "dependencies": "The Name determines which inputs are sequence values and the Comments state the divisibility conjecture. The implication uses only the defined evaluation and natural number divisibility.",
+      "hypotheses": "The sole premise for a natural argument is that its binary Gaussian evaluation vanishes. The domain includes zero and is unbounded.",
+      "nonvacuity": "The source lists zero and the positive number five. The two nonzero binary digits of five also exhibit cancellation at the Gaussian imaginary unit.",
+      "quantifiers": "The source quantifies over the values of the sequence of all Gaussian zeros. Quantification over every natural argument with the vanishing premise covers exactly those values.",
+      "scope_and_credit": "The entire one-way assertion is Reinhard Zumkeller’s OEIS conjecture. The Trureturing theorem proves that same assertion for all natural arguments.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a1be4a9003074442b9b400947ba1e7c4d9d525261c31ab3c1c796bdb83fa5a07",
+  "repository": "lean4human/L4H-20261210-221703-47BF-ZumkellerBinaryGaussianZerosDivisibleByFive",
+  "reviewer_operation": "site-review-Xdi_mtHCNMulEDkd2li20pK14uj0eb2YSF530dIeFZw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript records the full defining digit sum, its equivalent recurrence, and the one-way divisibility assertion. The A131853 Name and Comments identify all zero-evaluation inputs and conjecture divisibility for every resulting value. The A131851 link title and the recurrence in the A131853 snapshot support the defining equations. The target covers all natural numbers including zero. The accompanying fixed Trureturing declaration is a later proof of this same original conjecture.",
+  "source_digest": "9f3067960b84e17fc2f320264677fd11cd9edf82e24b3e1a55ba4569282fdf5b",
+  "target_id": "proposition"
+}
