@@ -24,6 +24,30 @@
           "value": "该猜想将二进制数位多项式在高斯虚数单位处的取值与所表示整数的被五整除性联系起来，涵盖所有非负整数。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero is the first displayed sequence value and is covered by the universal quantifier. The offset one concerns the index of the sequence, while the first value is zero.",
+        "correspondence": {
+          "conclusion": "The number five divides the input in the natural numbers, with Gaussian vanishing as the premise of this one-way implication.",
+          "correspondence": "The sequence enumerates exactly the Gaussian zeros. A statement about every value in that sequence is the implication for arbitrary natural inputs in the frozen proposition.",
+          "definitions": "The digits are the binary digits weighted by powers of two in the input and by powers of the Gaussian imaginary unit in the evaluation. The Lean recursion implements these weights by removing the least significant bit.",
+          "hypotheses": "The arbitrary input is a nonnegative integer and the evaluation must be zero in the Gaussian integers, which requires both integer coordinates to vanish.",
+          "reviewer": "site-review-Xdi_mtHCNMulEDkd2li20pK14uj0eb2YSF530dIeFZw",
+          "scope": "The target covers the full divisibility conjecture in A131853 over all natural inputs. The Trureturing proof is a later result for this same scope.",
+          "source_statement": "The Name of OEIS A131853 defines the sequence as all inputs with zero Gaussian evaluation. Its Comments state that each sequence value has remainder zero modulo five."
+        },
+        "dependencies": "The A131851 digit definition and A131853 program specify the evaluation. The Lean target imports the Gaussian integers and uses natural binary recursion. The later upstream theorem is cited only for the solution.",
+        "domains": "Inputs and higher-bit quotients are natural numbers including zero. Digits are Boolean bits, and evaluation takes place in the Gaussian integers.",
+        "evidence": {
+          "audit_sha256": "14ebfa7b0a973a49d56dedc3afc6ec10d9ab189126eb86b904db1f61e3f62188",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a1be4a9003074442b9b400947ba1e7c4d9d525261c31ab3c1c796bdb83fa5a07"
+        },
+        "nonvacuity": "The zero input has zero evaluation, and the source also lists the positive argument five, whose two nonzero digits have indices zero and two.",
+        "preparer": "site-publication-93b873aa0bd99fab80faa37e9bd0ff68ca36da96",
+        "reviewer": "site-review-Xdi_mtHCNMulEDkd2li20pK14uj0eb2YSF530dIeFZw",
+        "source_sha256": "9f3067960b84e17fc2f320264677fd11cd9edf82e24b3e1a55ba4569282fdf5b",
+        "target_digest": "a9dea51a26de95157af249616b53832a4cc83ddb0b1caa3080febebba0d19378"
+      },
       "source": {
         "authors": [
           "Reinhard Zumkeller"
@@ -34,7 +58,7 @@
         "revision": "93b873aa0bd99fab80faa37e9bd0ff68ca36da96",
         "sha256": "9f3067960b84e17fc2f320264677fd11cd9edf82e24b3e1a55ba4569282fdf5b"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a9dea51a26de95157af249616b53832a4cc83ddb0b1caa3080febebba0d19378"
     }
   }
